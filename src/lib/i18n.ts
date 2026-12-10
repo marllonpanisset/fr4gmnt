@@ -18,8 +18,9 @@ export type Messages = {
   Header: {
     descriptor: string;
     about: string;
-    sound: string;
+    campaign: string;
     sets: string;
+    media: string;
     gallery: string;
     booking: string;
     navigationLabel: string;
@@ -49,8 +50,60 @@ export type Messages = {
     index: string;
     category: string;
     title: string;
+    setLabel: string;
     listen: string;
     coverAltPrefix: string;
+    coverBackSuffix: string;
+    flipToBack: string;
+    flipToFront: string;
+  };
+  Campaign: {
+    index: string;
+    eyebrow: string;
+    title: string;
+    opening: string;
+    question: string;
+    vision: string;
+    cta: string;
+    imageAlt: string;
+  };
+  Media: {
+    index: string;
+    title: string;
+    intro: string;
+    biographyTitle: string;
+    biographyText: string;
+    biographyAction: string;
+    photosTitle: string;
+    photosText: string;
+    squarePhoto: string;
+    landscapePhoto: string;
+    portraitPhoto: string;
+    transparentPhoto: string;
+    transparentPhotoDescription: string;
+    download: string;
+    musicTitle: string;
+    musicText: string;
+    firstSet: string;
+    secondSet: string;
+    listen: string;
+    riderTitle: string;
+    riderText: string;
+    riderUnavailable: string;
+    presskitLabel: string;
+    presskitText: string;
+    presskitDownload: string;
+    presskitUnavailable: string;
+  };
+    Contact: {
+    index: string;
+    eyebrow: string;
+    title: string;
+    description: string;
+    bookingLabel: string;
+    emailNote: string;
+    socialLabel: string;
+    openExternal: string;
   };
   Metadata: {
     title: string;

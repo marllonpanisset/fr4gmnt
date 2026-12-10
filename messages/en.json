@@ -3,10 +3,11 @@
   "Header": {
     "descriptor": "ARTIST / RJ",
     "about": "About",
-    "sound": "Sound",
+    "campaign": "Campaign",
     "sets": "Sets",
+    "media": "Media",
     "gallery": "Gallery",
-    "booking": "Booking",
+    "booking": "Contact",
     "navigationLabel": "Main navigation",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -20,7 +21,7 @@
     }
   },
   "Hero": {
-    "eyebrow": "Underground Electronic Music",
+    "eyebrow": "Underground electronic music",
     "genres": "TECHNO / DARK DISCO / EBM",
     "location": "RIO DE JANEIRO, BRAZIL",
     "explore": "EXPLORE THE FREQUENCY",
@@ -30,19 +31,71 @@
     "index": "01 — PROFILE",
     "eyebrow": "DJ / INDEPENDENT ARTIST",
     "title": "A life shaped by sound and discovery.",
-    "lead": "My name is Marllon Panisset, known as FR4GMNT. I'm a DJ born in Rio de Janeiro. Music has always been part of my life, accompanying me through different phases, discoveries, and experiences.",
-    "body": "From rock to reggae, rap to Brazilian popular music, metal to electronic music, my influences have always taken different paths. Post-punk and gothic rock have also played an important role in shaping my musical identity, with bands like Bauhaus, Joy Division, and The Sisters of Mercy.\n\nMy professional journey began in software development, but my curiosity about mixing, transitions, and the possibilities of electronic music eventually grew into something more. What started as experimentation became the decision to dedicate my career to music.\n\nToday, FR4GMNT is an expression of that journey. Moving between Dark Disco, EBM, Darkwave, and different shades of Techno, I continue exploring sounds, experimenting with new directions, and developing my own identity as a DJ and producer.",
+    "lead": "My name is Marllon Panisset, known as FR4GMNT, a DJ and independent artist from Rio de Janeiro. My relationship with music has evolved through different phases, experiences and discoveries.",
+    "body": "My musical references span different territories, from rock, reggae, rap and metal to Brazilian and electronic music. Post-punk and gothic rock have also played an important role in shaping my sonic identity, with references such as Bauhaus, Joy Division and The Sisters of Mercy.\n\nMy professional career began in software development, but my curiosity about mixing, transitions and the possibilities of electronic music eventually opened up a new path. What started as experimentation became a desire to build a journey in music.\n\nToday, Techno is the main focus of FR4GMNT's musical research, exploring styles such as Raw, Deep and Hypnotic. Alongside this, I aim to develop sets that bring EBM and Dark Disco together, while exploring sounds such as Darkwave, Post-punk, Gothic Rock and Industrial. Different paths that reflect my interest in alternative music and underground culture.",
     "signature": "MUSIC WITHOUT BOUNDARIES. IDENTITY IN MOTION."
   },
   "SelectedSets": {
     "index": "02 — SELECTED SETS",
-    "category": "MIXCLOUD / LISTENING ARCHIVE",
-    "title": "Selected Sets",
+    "category": "MIXCLOUD / SET ARCHIVE",
+    "title": "Selected sets",
+    "setLabel": "SET",
     "listen": "LISTEN ON MIXCLOUD",
-    "coverAltPrefix": "Cover art for set"
+    "coverAltPrefix": "Set cover",
+    "coverBackSuffix": "back cover",
+    "flipToBack": "FLIP COVER",
+    "flipToFront": "VIEW FRONT"
+  },
+  "Campaign": {
+    "index": "03 — CAMPAIGN",
+    "eyebrow": "MUSIC / TECHNOLOGY / INDEPENDENT CULTURE",
+    "title": "THE PARTY NEVER ENDS.",
+    "opening": "Music brings people together. Parties create stories. And underground culture grows stronger through everyone who takes part, creates and keeps the scene alive.",
+    "question": "But what if these connections didn't have to end when the party is over?",
+    "vision": "We are developing an initiative that brings together music, technology and independent culture. A proposal to bring people closer, create new opportunities for connection and strengthen the underground community, both on and off the dancefloor.",
+    "cta": "DISCOVER THE INITIATIVE",
+    "imageAlt": "Collection of vinyl records arranged on a shelf."
+  },
+  "Media": {
+    "index": "05 — MEDIA",
+    "title": "PRESS MATERIALS.",
+    "intro": "Official FR4GMNT materials for promotion, events and press. Find information about the artist, promotional photographs, sets and technical details.",
+    "biographyTitle": "BIOGRAPHY",
+    "biographyText": "The artist's biography is available in the About section.",
+    "biographyAction": "READ BIOGRAPHY",
+    "photosTitle": "PROMOTIONAL PHOTOGRAPHS",
+    "photosText": "Official portraits available in square, landscape and vertical formats.",
+    "squarePhoto": "SQUARE PORTRAIT",
+    "landscapePhoto": "PROMOTIONAL PHOTO · LANDSCAPE",
+    "portraitPhoto": "PROMOTIONAL PHOTO · PORTRAIT",
+    "transparentPhoto": "CUTOUT PHOTO — TRANSPARENT PNG",
+    "transparentPhotoDescription": "Official artist photograph with the background removed, prepared for use in flyers and promotional materials.",
+    "download": "DOWNLOAD",
+    "musicTitle": "MUSIC",
+    "musicText": "Sets published on Mixcloud.",
+    "firstSet": "NIGHT PROPHET 001 — Dark Alternative",
+    "secondSet": "HYPNOTIC STATE",
+    "listen": "LISTEN ON MIXCLOUD",
+    "riderTitle": "TECHNICAL RIDER",
+    "riderText": "The technical document is being prepared.",
+    "riderUnavailable": "NOT YET AVAILABLE",
+    "presskitLabel": "OFFICIAL PRESS KIT",
+    "presskitText": "The official document will bring together FR4GMNT's information and promotional materials.",
+    "presskitDownload": "DOWNLOAD PRESS KIT",
+    "presskitUnavailable": "DOCUMENT IN PREPARATION"
+  },
+  "Contact": {
+    "index": "06 — CONTACT",
+    "eyebrow": "BOOKING / COLLABORATIONS",
+    "title": "LET'S TALK.",
+    "description": "For invitations, performances, collaborations and projects related to underground electronic music, get in touch.",
+    "bookingLabel": "BOOKING INQUIRIES",
+    "emailNote": "Get in touch directly by email.",
+    "socialLabel": "FOLLOW FR4GMNT",
+    "openExternal": "opens in a new tab"
   },
   "Metadata": {
-    "title": "FR4GMNT — Electronic Press Kit",
-    "description": "FR4GMNT — Underground electronic music from Rio de Janeiro, Brazil. Techno, Dark Disco and EBM."
+    "title": "FR4GMNT — Press Kit",
+    "description": "FR4GMNT — Underground electronic music from Rio de Janeiro. Techno, Dark Disco and EBM."
   }
 }

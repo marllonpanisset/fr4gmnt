@@ -75,7 +75,7 @@ a:focus-visible {
 }
 
 .site-header {
-  position: absolute;
+  position: fixed;
   z-index: 20;
   top: 0;
   left: 0;
@@ -85,6 +85,10 @@ a:focus-visible {
   align-items: center;
   justify-content: space-between;
   padding: 0 clamp(40px, 7vw, 104px);
+  border-bottom: 1px solid rgb(240 240 237 / 8%);
+  background: rgb(16 15 15 / 88%);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
 }
 
 .site-header__identity {
@@ -192,13 +196,11 @@ a:focus-visible {
   transition: transform 180ms ease;
 }
 
-.site-nav__link:hover,
-.site-nav__link--featured {
+.site-nav__link:hover {
   color: var(--color-acid);
 }
 
-.site-nav__link:hover::after,
-.site-nav__link--featured::after {
+.site-nav__link:hover::after {
   transform: scaleX(1);
 }
 
@@ -217,14 +219,7 @@ a:focus-visible {
   z-index: 6;
   min-height: min(100svh, calc(100vw + 225px));
   isolation: isolate;
-  background-color: var(--color-carbon);
-  background-image: radial-gradient(
-    ellipse 145% 125% at 38% 46%,
-    #171819 0%,
-    #141516 44%,
-    #111213 80%,
-    var(--color-carbon) 100%
-  );
+  background-color: #050606;
 }
 
 .hero__content {
@@ -481,7 +476,9 @@ a:focus-visible {
   grid-row: 1 / span 2;
   align-self: center;
   max-width: 620px;
-  padding-top: clamp(12px, 3vw, 40px);
+  padding: clamp(12px, 3vw, 40px) clamp(18px, 3vw, 32px);
+  background-color: rgb(0 0 0 / 60%);
+  color: #fff;
 }
 
 .about__lead,
@@ -499,7 +496,7 @@ a:focus-visible {
 .about__body {
   max-width: 54ch;
   margin-top: clamp(20px, 3vw, 34px);
-  color: var(--color-industrial);
+  color: var(--color-paper);
   font-size: clamp(13px, 1.2vw, 15px);
   line-height: 1.8;
 }
@@ -587,7 +584,7 @@ a:focus-visible {
   }
 
   .about__copy {
-    padding-top: 0;
+    padding: clamp(18px, 5vw, 24px);
   }
 }
 
@@ -747,14 +744,17 @@ a:focus-visible {
 
   .site-nav--mobile {
     position: absolute;
-    top: 62px;
+    top: calc(100% - 1px);
     right: 24px;
     left: 24px;
     display: flex;
     flex-direction: column;
     padding: 12px 20px;
+    border: 1px solid rgb(240 240 237 / 10%);
     border-top: 1px solid var(--color-acid);
-    background: var(--color-graphite);
+    background: rgb(34 36 39 / 98%);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
   }
 
   .site-nav--mobile .site-nav__link {
@@ -788,23 +788,6 @@ a:focus-visible {
   .hero {
     height: 100vh;
     height: 100svh;
-  }
-
-  .hero::before {
-    position: absolute;
-    z-index: 1;
-    top: 0;
-    bottom: 0;
-    left: calc(100% - min(100svh, 100vw) - clamp(96px, 12vw, 220px));
-    width: clamp(96px, 12vw, 220px);
-    background: linear-gradient(
-      90deg,
-      rgb(16 15 15 / 0%) 0%,
-      rgb(16 15 15 / 24%) 46%,
-      rgb(16 15 15 / 68%) 100%
-    );
-    content: "";
-    pointer-events: none;
   }
 
   .hero__content {

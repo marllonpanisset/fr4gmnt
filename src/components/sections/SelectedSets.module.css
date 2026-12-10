@@ -65,21 +65,86 @@
   min-width: 0;
 }
 
-.item:nth-child(2) {
-  margin-top: clamp(36px, 6vw, 84px);
-}
-
 .cover {
+  position: relative;
   width: 100%;
   aspect-ratio: 1;
   margin: 0;
+  perspective: 1400px;
+  isolation: isolate;
+}
+
+.flipScene,
+.flipInner,
+.face {
+  position: absolute;
+  inset: 0;
+}
+
+.flipScene,
+.flipInner {
+  transform-style: preserve-3d;
+}
+
+.flipInner {
+  transition: transform 700ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+
+.isFlipped .flipInner {
+  transform: rotateY(180deg);
+}
+
+.face {
+  overflow: hidden;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.back {
+  transform: rotateY(180deg);
 }
 
 .image {
   display: block;
   width: 100%;
-  height: auto;
+  height: 100%;
   object-fit: contain;
+}
+
+.flipControl {
+  position: absolute;
+  z-index: 1;
+  right: 12px;
+  bottom: 12px;
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 8px;
+  padding: 0 10px;
+  border: 1px solid rgb(240 240 237 / 30%);
+  background: rgb(16 17 19 / 86%);
+  color: var(--color-paper);
+  cursor: pointer;
+  font-family: var(--font-technical);
+  font-size: 8px;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-transform: uppercase;
+}
+
+.flipControl svg {
+  flex: 0 0 auto;
+  color: var(--color-acid);
+}
+
+.flipControl:hover {
+  border-color: var(--color-acid);
+  color: var(--color-acid);
+}
+
+.flipControl:focus-visible {
+  outline: 1px solid var(--color-acid);
+  outline-offset: 4px;
 }
 
 .details {
@@ -211,6 +276,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+  .flipInner {
+    transition-duration: 0.01ms;
+  }
+
   .listen,
   .listen svg {
     transition: none;

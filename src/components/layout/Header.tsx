@@ -6,8 +6,8 @@ import { useEffect, useState } from "react";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import type { Locale, Messages } from "@/lib/i18n";
 
-const linkKeys = ["about", "sound", "sets", "gallery", "booking"] as const;
-const linkTargets = ["#about", "#sound", "#sets", "#gallery", "#booking"] as const;
+const linkKeys = ["about", "sets", "campaign", "media", "booking"] as const;
+const linkTargets = ["#about", "#sets", "#campaign", "#media", "#booking"] as const;
 
 type HeaderProps = {
   locale: Locale;
