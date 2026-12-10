@@ -24,6 +24,7 @@
 .index,
 .category,
 .setNumber {
+  font-size: 10px;
   margin: 0;
   font-family: var(--font-technical);
   font-size: 9px;
@@ -126,7 +127,7 @@
   color: var(--color-paper);
   cursor: pointer;
   font-family: var(--font-technical);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   line-height: 1;
   text-transform: uppercase;
@@ -156,6 +157,7 @@
 }
 
 .setNumber {
+  font-size: 10px;
   color: var(--color-industrial);
 }
 
@@ -180,7 +182,7 @@
   border-bottom: 1px solid var(--color-acid);
   color: var(--color-paper);
   font-family: var(--font-technical);
-  font-size: 8px;
+  font-size: 10px;
   letter-spacing: 0.08em;
   line-height: 1.4;
   text-align: right;

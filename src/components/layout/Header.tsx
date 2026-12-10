@@ -12,9 +12,10 @@ const linkTargets = ["#about", "#sets", "#campaign", "#media", "#booking"] as co
 type HeaderProps = {
   locale: Locale;
   messages: Messages["Header"];
+  homeHref?: string;
 };
 
-export function Header({ locale, messages }: HeaderProps) {
+export function Header({ locale, messages, homeHref = `/${locale}#home` }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const reduceMotion = useReducedMotion() ?? false;
   const links = linkKeys.map((key, index) => ({
@@ -36,9 +37,9 @@ export function Header({ locale, messages }: HeaderProps) {
 
   return (
     <header className="site-header">
-      <a className="site-header__identity" href={`/${locale}#home`} aria-label="FR4GMNT">
+      <a className="site-header__identity" href={homeHref} aria-label="FR4GMNT">
         <span className="site-header__mark" aria-hidden="true">
-          F<span>4</span>GMNT
+          FR<span>4</span>GMNT
         </span>
         <span className="site-header__descriptor">{messages.descriptor}</span>
       </a>

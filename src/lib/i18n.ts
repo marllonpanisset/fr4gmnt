@@ -7,6 +7,11 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "pt";
 export const localeCookieName = "FR4GMNT_LOCALE";
+export const campaignSlugs: Record<Locale, string> = {
+  pt: "campanha",
+  en: "campaign",
+  es: "campana"
+};
 
 export const localeHtmlTags: Record<Locale, string> = {
   pt: "pt-BR",
@@ -95,7 +100,7 @@ export type Messages = {
     presskitDownload: string;
     presskitUnavailable: string;
   };
-    Contact: {
+  Contact: {
     index: string;
     eyebrow: string;
     title: string;
@@ -104,6 +109,43 @@ export type Messages = {
     emailNote: string;
     socialLabel: string;
     openExternal: string;
+  };
+  UnderFrequencyPage: {
+    metadataTitle: string;
+    metadataDescription: string;
+    heroImageAlt: string;
+    heroEyebrow: string;
+    headline: string;
+    subheading: string;
+    scrollLabel: string;
+    originIndex: string;
+    originEyebrow: string;
+    originTitle: string;
+    originParagraphOne: string;
+    originParagraphTwo: string;
+    originStatement: string;
+    visionIndex: string;
+    visionEyebrow: string;
+    visionTitle: string;
+    visionText: string;
+    connect: string;
+    document: string;
+    strengthen: string;
+    dimensionsIndex: string;
+    dimensionsEyebrow: string;
+    dimensionsTitle: string;
+    inDevelopment: string;
+    digitalTitle: string;
+    digitalText: string;
+    physicalTitle: string;
+    physicalText: string;
+    physicalImageAlt: string;
+    closingIndex: string;
+    closingTextOne: string;
+    closingTextTwo: string;
+    closingSignature: string;
+    closingCta: string;
+    closingCtaNote: string;
   };
   Metadata: {
     title: string;

@@ -24,7 +24,7 @@
 .status {
   margin: 0;
   font-family: var(--font-technical);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.09em;
   line-height: 1.5;
   text-transform: uppercase;
@@ -108,7 +108,7 @@
   gap: 14px;
   color: var(--color-paper);
   font-family: var(--font-technical);
-  font-size: 9px;
+  font-size: 10px;
   letter-spacing: 0.06em;
   line-height: 1.5;
   text-decoration: none;
@@ -169,7 +169,7 @@
 .assetDescription {
   margin: 0 0 16px;
   color: var(--color-industrial);
-  font-size: 12px;
+  font-size: 13px;
   line-height: 1.65;
 }
 
@@ -192,7 +192,7 @@
   align-items: center;
   gap: 7px;
   color: var(--color-industrial);
-  font-size: 8px;
+  font-size: 10px;
   white-space: nowrap;
 }
 
@@ -200,7 +200,7 @@
   display: inline-block;
   margin-top: 18px;
   color: var(--color-industrial);
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .presskit {
@@ -245,7 +245,7 @@
   color: var(--color-carbon);
   cursor: pointer;
   font-family: var(--font-technical);
-  font-size: 9px;
+  font-size: 10px;
   font-weight: 700;
   letter-spacing: 0.06em;
   line-height: 1.4;
