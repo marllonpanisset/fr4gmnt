@@ -45,6 +45,13 @@ export type Messages = {
     body: string;
     signature: string;
   };
+  SelectedSets: {
+    index: string;
+    category: string;
+    title: string;
+    listen: string;
+    coverAltPrefix: string;
+  };
   Metadata: {
     title: string;
     description: string;

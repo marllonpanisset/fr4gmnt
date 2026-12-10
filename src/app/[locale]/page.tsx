@@ -2,6 +2,7 @@ import { notFound } from "next/navigation";
 import { Header } from "@/components/layout/Header";
 import { Hero } from "@/components/sections/Hero";
 import { About } from "@/components/sections/About";
+import { SelectedSets } from "@/components/sections/SelectedSets";
 import { getMessages, isLocale } from "@/lib/i18n";
 
 export default async function LocaleHomePage({
@@ -19,6 +20,7 @@ export default async function LocaleHomePage({
       <Header locale={requestedLocale} messages={messages.Header} />
       <Hero messages={messages.Hero} />
       <About messages={messages.About} />
+      <SelectedSets messages={messages.SelectedSets} />
     </main>
   );
 }
