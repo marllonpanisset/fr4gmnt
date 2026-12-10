@@ -1,0 +1,41 @@
+
+{
+  "Header": {
+    "descriptor": "ARTISTA / RJ",
+    "about": "Sobre mí",
+    "sound": "Sonido",
+    "sets": "Sets",
+    "gallery": "Galería",
+    "booking": "Contrataciones",
+    "navigationLabel": "Navegación principal",
+    "openMenu": "Abrir menú",
+    "closeMenu": "Cerrar menú",
+    "menuText": "MENÚ",
+    "closeMenuText": "CERRAR",
+    "languageLabel": "Seleccionar idioma",
+    "languageNames": {
+      "pt": "Portugués brasileño",
+      "en": "Inglés",
+      "es": "Español"
+    }
+  },
+  "Hero": {
+    "eyebrow": "Música Electrónica Underground",
+    "genres": "TECHNO / DARK DISCO / EBM",
+    "location": "RÍO DE JANEIRO, BRASIL",
+    "explore": "EXPLORAR LA FRECUENCIA",
+    "imageAlt": "FR4GMNT con chaqueta negra y gafas de sol sobre un fondo oscuro."
+  },
+  "About": {
+    "index": "01 — PERFIL",
+    "eyebrow": "DJ / ARTISTA INDEPENDIENTE",
+    "title": "Una vida entre sonidos y descubrimientos.",
+    "lead": "Me llamo Marllon Panisset, soy FR4GMNT, DJ nacido en Río de Janeiro. La música siempre ha formado parte de mi vida, acompañándome a través de distintas etapas, descubrimientos y experiencias.",
+    "body": "Del rock al reggae, del rap a la música popular brasileña, del metal a la música electrónica, mis influencias siempre han recorrido caminos diferentes. El post-punk y el rock gótico también han tenido un papel importante en esta construcción, con bandas como Bauhaus, Joy Division y The Sisters of Mercy.\n\nMi trayectoria profesional comenzó en el desarrollo de software, pero la curiosidad por las mezclas, las transiciones y las posibilidades de la música electrónica terminó despertando algo más grande. Lo que comenzó como experimentación se convirtió en la decisión de dedicar mi carrera a la música.\n\nHoy, FR4GMNT es la expresión de ese recorrido. Entre Dark Disco, EBM, Darkwave y distintas vertientes del Techno, sigo explorando sonoridades, experimentando con nuevos caminos y desarrollando mi propia identidad como DJ y productor.",
+    "signature": "MÚSICA SIN FRONTERAS. IDENTIDAD EN MOVIMIENTO."
+  },
+  "Metadata": {
+    "title": "FR4GMNT — Kit de Prensa",
+    "description": "FR4GMNT — Música electrónica underground de Río de Janeiro, Brasil. Techno, Dark Disco y EBM."
+  }
+}
