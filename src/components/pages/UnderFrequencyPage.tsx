@@ -1,10 +1,10 @@
 import { ArrowDown, ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import { Header } from "@/components/layout/Header";
-import { campaignSlugs, getMessages, type Locale, type Messages } from "@/lib/i18n";
+import { getMessages, type Locale, type Messages } from "@/lib/i18n";
 import styles from "./UnderFrequencyPage.module.css";
 
-const instagramUrl = "https://www.instagram.com/fr4gmnt.wav/";
+const instagramUrl = "https://www.instagram.com/theunderfrequency/";
 
 export function UnderFrequencyPage({
   locale,
@@ -13,11 +13,10 @@ export function UnderFrequencyPage({
   locale: Locale;
   messages: Messages["UnderFrequencyPage"];
 }) {
-  const homeHref = `/${locale}/${campaignSlugs[locale]}#campaign`;
 
   return (
     <main className={`site-shell ${styles.page}`}>
-      <Header locale={locale} messages={getMessages(locale).Header} homeHref={homeHref} />
+      <Header locale={locale} messages={getMessages(locale).Header} />
 
       <section className={styles.hero} id="campaign" aria-labelledby="campaign-page-title">
         <Image

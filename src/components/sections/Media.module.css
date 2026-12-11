@@ -81,6 +81,10 @@
   min-width: 0;
 }
 
+.resourceCopy > .presskitButton {
+  margin-top: 1.5rem;
+}
+
 .resourceTitle {
   margin: 0;
   color: var(--color-paper);

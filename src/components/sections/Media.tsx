@@ -8,7 +8,7 @@ const officialRiderTecnicoUrl: string = "/fr4gmnt-rider-tecnico.pdf";
 const photoLinks = [
   { href: "/images/hero.png", label: "squarePhoto" },
   { href: "/images/perfil-desktop.png", label: "landscapePhoto" },
-  { href: "/images/perfil-mobile.png", label: "portraitPhoto" },
+  { href: "/images/perfil-portrait.jpg", label: "portraitPhoto" },
   {
     href: "/images/fr4gmnt-press-photo-transparent.png",
     label: "transparentPhoto",
