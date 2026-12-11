@@ -1,6 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
 import Image from "next/image";
 import type { Locale, Messages } from "@/lib/i18n";
+import { campaignSlugs } from "@/lib/i18n";
 import styles from "./Campaign.module.css";
 
 export function Campaign({
@@ -26,7 +27,7 @@ export function Campaign({
             <p className={styles.vision}>{messages.vision}</p>
           </div>
 
-          <a className={styles.cta} href={`/${locale}/campaign`}>
+          <a className={styles.cta} href={`/${locale}/${campaignSlugs[locale]}`}>
             <span>{messages.cta}</span>
             <ArrowUpRight aria-hidden="true" size={18} strokeWidth={1.5} />
           </a>

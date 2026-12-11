@@ -2,7 +2,8 @@ import { ArrowDownToLine, ArrowUpRight } from "lucide-react";
 import type { Messages } from "@/lib/i18n";
 import styles from "./Media.module.css";
 
-const officialPresskitUrl: string | null = null;
+const officialPresskitUrl: string = "/fr4gmnt-presskit.pdf";
+const officialRiderTecnicoUrl: string = "/fr4gmnt-rider-tecnico.pdf";
 
 const photoLinks = [
   { href: "/images/hero.png", label: "squarePhoto" },
@@ -112,8 +113,15 @@ export function Media({ messages }: { messages: Messages["Media"] }) {
             <p className={styles.resourceNumber}>04</p>
             <div className={styles.resourceCopy}>
               <h3 className={styles.resourceTitle}>{messages.riderTitle}</h3>
-              <p className={styles.description}>{messages.riderText}</p>
-              <p className={styles.status}>{messages.riderUnavailable}</p>
+              
+              <a
+                className={styles.presskitButton}
+                href={officialRiderTecnicoUrl}
+                download
+              >
+                <span>{messages.riderDownload}</span>
+                <ArrowDownToLine aria-hidden="true" size={17} strokeWidth={1.5} />
+              </a>
             </div>
           </article>
         </div>
@@ -122,7 +130,7 @@ export function Media({ messages }: { messages: Messages["Media"] }) {
           <div className={styles.presskitCopy}>
             <p className={styles.presskitLabel}>{messages.presskitLabel}</p>
             <p className={styles.presskitDescription}>{messages.presskitText}</p>
-            <p className={styles.status}>{messages.presskitUnavailable}</p>
+            
           </div>
           {officialPresskitUrl ? (
             <a className={styles.presskitButton} href={officialPresskitUrl} download>

@@ -8,9 +8,9 @@ export type Locale = (typeof locales)[number];
 export const defaultLocale: Locale = "pt";
 export const localeCookieName = "FR4GMNT_LOCALE";
 export const campaignSlugs: Record<Locale, string> = {
-  pt: "campanha",
+  pt: "campaign",
   en: "campaign",
-  es: "campana"
+  es: "campaign"
 };
 
 export const localeHtmlTags: Record<Locale, string> = {
@@ -94,7 +94,8 @@ export type Messages = {
     listen: string;
     riderTitle: string;
     riderText: string;
-    riderUnavailable: string;
+    riderUnavailable?: string;
+    riderDownload?: string;
     presskitLabel: string;
     presskitText: string;
     presskitDownload: string;
