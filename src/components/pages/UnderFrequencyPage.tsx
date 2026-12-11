@@ -19,15 +19,6 @@ export function UnderFrequencyPage({
       <Header locale={locale} messages={getMessages(locale).Header} />
 
       <section className={styles.hero} id="campaign" aria-labelledby="campaign-page-title">
-        <Image
-          alt={messages.heroImageAlt}
-          className={styles.heroImage}
-          fill
-          priority
-          sizes="100vw"
-          src="/images/vinyl-collection.png"
-          unoptimized
-        />
         <div className={styles.heroScrim} aria-hidden="true" />
 
         <div className={styles.heroContent}>

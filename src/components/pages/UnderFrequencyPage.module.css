@@ -10,13 +10,7 @@
   isolation: isolate;
   overflow: hidden;
   padding: clamp(140px, 18vh, 220px) clamp(28px, 8vw, 124px) clamp(56px, 8vw, 108px);
-  background: #090a0a;
-}
-
-.heroImage {
-  z-index: -2;
-  object-fit: cover;
-  object-position: center 48%;
+  background: #080909 url("/images/under-frequency-hero-background.png") center / cover no-repeat;
 }
 
 .heroScrim {
@@ -24,8 +18,8 @@
   z-index: -1;
   inset: 0;
   background:
-    linear-gradient(90deg, rgb(8 9 9 / 82%) 0%, rgb(8 9 9 / 54%) 46%, rgb(8 9 9 / 8%) 100%),
-    linear-gradient(0deg, rgb(8 9 9 / 82%) 0%, transparent 58%);
+    linear-gradient(90deg, rgb(8 9 9 / 72%) 0%, rgb(8 9 9 / 38%) 42%, rgb(8 9 9 / 6%) 100%),
+    linear-gradient(0deg, rgb(8 9 9 / 70%) 0%, transparent 56%);
 }
 
 .heroContent {
@@ -63,10 +57,10 @@
   margin: 16px 0 0 -0.07em;
   color: var(--color-paper);
   font-family: var(--font-display);
-  font-size: clamp(5rem, 13.4vw, 12.75rem);
+  font-size: clamp(4rem, 8.5vw, 8rem);
   font-weight: 800;
   letter-spacing: -0.105em;
-  line-height: 0.77;
+  line-height: 0.82;
   text-wrap: balance;
 }
 
@@ -467,10 +461,6 @@
     padding: 132px 24px 70px;
   }
 
-  .heroImage {
-    object-position: 48% center;
-  }
-
   .heroScrim {
     background:
       linear-gradient(0deg, rgb(8 9 9 / 88%) 0%, rgb(8 9 9 / 48%) 68%, rgb(8 9 9 / 24%) 100%);
@@ -488,7 +478,7 @@
   .heroTitle {
     max-width: 9ch;
     margin-top: 20px;
-    font-size: clamp(4rem, 17vw, 6.5rem);
+    font-size: clamp(2.75rem, 11vw, 4.5rem);
   }
 
   .heroSubheading {
