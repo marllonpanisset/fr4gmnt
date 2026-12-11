@@ -434,10 +434,6 @@
     background-position: 72% center;
   }
 
-  .heroTitle {
-    font-size: clamp(5rem, 14vw, 8rem);
-  }
-
   .origin,
   .dimensionsHeader,
   .closing {
