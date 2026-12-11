@@ -431,6 +431,7 @@
 @media (max-width: 900px) {
   .hero {
     min-height: 90svh;
+    background-position: 72% center;
   }
 
   .heroTitle {
@@ -459,6 +460,7 @@
     min-height: 88svh;
     align-items: flex-end;
     padding: 132px 24px 70px;
+    background-position: 82% center;
   }
 
   .heroScrim {
