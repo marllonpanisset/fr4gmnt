@@ -7,12 +7,6 @@ export type Locale = (typeof locales)[number];
 
 export const defaultLocale: Locale = "pt";
 export const localeCookieName = "FR4GMNT_LOCALE";
-export const campaignSlugs: Record<Locale, string> = {
-  pt: "campaign",
-  en: "campaign",
-  es: "campaign"
-};
-
 export const localeHtmlTags: Record<Locale, string> = {
   pt: "pt-BR",
   en: "en",
@@ -23,7 +17,6 @@ export type Messages = {
   Header: {
     descriptor: string;
     about: string;
-    campaign: string;
     sets: string;
     media: string;
     gallery: string;
@@ -61,16 +54,6 @@ export type Messages = {
     coverBackSuffix: string;
     flipToBack: string;
     flipToFront: string;
-  };
-  Campaign: {
-    index: string;
-    eyebrow: string;
-    title: string;
-    opening: string;
-    question: string;
-    vision: string;
-    cta: string;
-    imageAlt: string;
   };
   Media: {
     index: string;
@@ -110,43 +93,6 @@ export type Messages = {
     emailNote: string;
     socialLabel: string;
     openExternal: string;
-  };
-  UnderFrequencyPage: {
-    metadataTitle: string;
-    metadataDescription: string;
-    heroImageAlt: string;
-    heroEyebrow: string;
-    headline: string;
-    subheading: string;
-    scrollLabel: string;
-    originIndex: string;
-    originEyebrow: string;
-    originTitle: string;
-    originParagraphOne: string;
-    originParagraphTwo: string;
-    originStatement: string;
-    visionIndex: string;
-    visionEyebrow: string;
-    visionTitle: string;
-    visionText: string;
-    connect: string;
-    document: string;
-    strengthen: string;
-    dimensionsIndex: string;
-    dimensionsEyebrow: string;
-    dimensionsTitle: string;
-    inDevelopment: string;
-    digitalTitle: string;
-    digitalText: string;
-    physicalTitle: string;
-    physicalText: string;
-    physicalImageAlt: string;
-    closingIndex: string;
-    closingTextOne: string;
-    closingTextTwo: string;
-    closingSignature: string;
-    closingCta: string;
-    closingCtaNote: string;
   };
   Metadata: {
     title: string;

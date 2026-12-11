@@ -29,7 +29,6 @@ No `test` script is configured. Do not expect a test runner.
 - Use Next.js `<Image>` component with `unoptimized` prop (Tailwind CSS v4 + PostCSS setup; no Turbopack image optimization).
 - Common patterns:
   - Hero: `/images/hero.png`
-  - Vinyl collection: `/images/vinyl-collection.png`
   - Sets: `/images/set-XXX.png`
   - Photos: `/images/perfil-desktop.png`, `/images/perfil-mobile.png`, `/images/hero.png`
   - Transparent PNG: `/images/fr4gmnt-press-photo-transparent.png`
@@ -39,9 +38,7 @@ No `test` script is configured. Do not expect a test runner.
 | Component | Purpose |
 |-----------|---------|
 | `Header` | Top navigation with language switcher, menu toggle, links to sections |
-| `UnderFrequencyPage` | Main landing page with hero, origin/vision/dimensions/closing sections |
 | `SelectedSets` | **Client-only** (`"use client"`); interactive flip-card sets with `pointerenter`/`pointerleave` to flip |
-| `Campaign` | Links to `/${locale}/${campaignSlugs[locale]}` (`/campanha` for pt, `/campaign` for en/es) |
 | `Media` | Press materials gallery; rider unavailable banner; presskit download disabled until configured |
 | `Contact` | Email `dj.fr4gmnt@proton.me` and social links (Instagram, Mixcloud) |
 | `LanguageSwitcher` | Flag-based locale switcher; persists choice in cookie |
@@ -55,6 +52,7 @@ No `test` script is configured. Do not expect a test runner.
 ## i18n Proxy (`src/proxy.ts`)
 
 - middleware that redirects `/` (root) to the detected/selected locale path.
+- Legacy campaign URLs (`/${locale}/campaign`) permanently redirect to the matching localized home.
 - Matcher **excludes** `/api`, `/trpc`, `/_next`, `/_vercel`, and file extensions (`.*\\..*`).
 - If you add API routes under the locale prefix, extend the matcher regex accordingly.
 

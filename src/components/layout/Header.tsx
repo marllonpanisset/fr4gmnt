@@ -3,12 +3,11 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
-import { usePathname } from "next/navigation";
 import { LanguageSwitcher } from "@/components/layout/LanguageSwitcher";
 import type { Locale, Messages } from "@/lib/i18n";
 
-const linkKeys = ["about", "sets", "campaign", "media", "booking"] as const;
-const linkAnchors = ["#about", "#sets", "#campaign", "#media", "#booking"] as const;
+const linkKeys = ["about", "sets", "media", "booking"] as const;
+const linkAnchors = ["#about", "#sets", "#media", "#booking"] as const;
 
 type HeaderProps = {
   locale: Locale;
@@ -18,21 +17,11 @@ type HeaderProps = {
 export function Header({ locale, messages }: HeaderProps) {
   const [menuOpen, setMenuOpen] = useState(false);
   const reduceMotion = useReducedMotion() ?? false;
-  const pathname = usePathname();
-
-  // Detect if we're on the campaign page: /${locale}/campaign
-  const isCampaignPage = pathname === `/${locale}/campaign`;
-
-  // Build link hrefs:
-  // - On home page (/${locale}): use anchors like #about, #sets, etc.
-  // - On campaign page (/${locale}/campaign): link to home with anchors /${locale}#about, etc.
   const links = linkKeys.map((key, index) => {
     const anchor = linkAnchors[index];
-    // If on campaign page, prefix with locale; otherwise just use the anchor
-    const href = isCampaignPage ? `/${locale}${anchor}` : anchor;
     return {
       label: messages[key],
-      href,
+      href: anchor,
       featured: key === "booking",
     };
   });

@@ -1,9 +1,7 @@
-
 {
   "Header": {
     "descriptor": "ARTISTA / RJ",
     "about": "Sobre",
-    "campaign": "Campanha",
     "sets": "Sets",
     "media": "Mídia",
     "gallery": "Galeria",
@@ -28,13 +26,13 @@
     "imageAlt": "FR4GMNT com jaqueta preta e óculos escuros diante de um fundo escuro."
   },
   "About": {
-  "index": "01 — PERFIL",
-  "eyebrow": "DJ / ARTISTA INDEPENDENTE",
-  "title": "Uma vida entre sons e descobertas.",
-  "lead": "Me chamo Marllon Panisset, sou o FR4GMNT, DJ e artista independente do Rio de Janeiro. Minha relação com a música foi construída ao longo de diferentes fases, experiências e descobertas.",
-  "body": "Minhas referências musicais atravessam diferentes territórios, do rock, reggae, rap e metal à música brasileira e eletrônica. O post-punk e o rock gótico também tiveram um papel importante na construção da minha identidade sonora, especialmente através de bandas como Bauhaus, Joy Division e The Sisters of Mercy.\n\nMinha trajetória profissional começou no desenvolvimento de software, mas a curiosidade pelas mixagens, transições e possibilidades da música eletrônica acabou despertando um novo caminho. O que começou como experimentação se transformou na vontade de construir uma trajetória na música.\n\nHoje, o Techno é o principal eixo da pesquisa musical do FR4GMNT, explorando vertentes como Raw, Deep e Hypnotic. Em paralelo, busco desenvolver sets que aproximem EBM e Dark Disco, além de explorar sonoridades como Darkwave, Post-punk, Gothic Rock e Industrial. Diferentes caminhos que refletem meu interesse pela música alternativa e pela cultura underground.",
-  "signature": "MÚSICA SEM FRONTEIRAS. IDENTIDADE EM MOVIMENTO."
-},
+    "index": "01 — PERFIL",
+    "eyebrow": "DJ / ARTISTA INDEPENDENTE",
+    "title": "Uma vida entre sons e descobertas.",
+    "lead": "Me chamo Marllon Panisset, sou o FR4GMNT, DJ e artista independente do Rio de Janeiro. Minha relação com a música foi construída ao longo de diferentes fases, experiências e descobertas.",
+    "body": "Minhas referências musicais atravessam diferentes territórios, do rock, reggae, rap e metal à música brasileira e eletrônica. O post-punk e o rock gótico também tiveram um papel importante na construção da minha identidade sonora, especialmente através de bandas como Bauhaus, Joy Division e The Sisters of Mercy.\n\nMinha trajetória profissional começou no desenvolvimento de software, mas a curiosidade pelas mixagens, transições e possibilidades da música eletrônica acabou despertando um novo caminho. O que começou como experimentação se transformou na vontade de construir uma trajetória na música.\n\nHoje, o Techno é o principal eixo da pesquisa musical do FR4GMNT, explorando vertentes como Raw, Deep e Hypnotic. Em paralelo, busco desenvolver sets que aproximem EBM e Dark Disco, além de explorar sonoridades como Darkwave, Post-punk, Gothic Rock e Industrial. Diferentes caminhos que refletem meu interesse pela música alternativa e pela cultura underground.",
+    "signature": "MÚSICA SEM FRONTEIRAS. IDENTIDADE EM MOVIMENTO."
+  },
   "SelectedSets": {
     "index": "02 — SETS SELECIONADOS",
     "category": "MIXCLOUD / ARQUIVO DE SETS",
@@ -46,55 +44,8 @@
     "flipToBack": "VIRAR CAPA",
     "flipToFront": "VER FRENTE"
   },
-  "Campaign": {
-    "index": "03 — CAMPANHA",
-    "eyebrow": "MÚSICA / TECNOLOGIA / CULTURA INDEPENDENTE",
-    "title": "A FESTA NÃO TERMINA.",
-    "opening": "A música aproxima pessoas. As festas criam histórias. E a cultura underground ganha força com quem participa, cria e mantém essa cena viva.",
-    "question": "Mas e se essas conexões não precisassem terminar quando a festa acaba?",
-    "vision": "Estamos desenvolvendo uma iniciativa que une música, tecnologia e cultura independente. Uma proposta para aproximar pessoas, criar novas possibilidades de conexão e fortalecer a comunidade underground, dentro e fora das pistas.",
-    "cta": "CONHEÇA A INICIATIVA",
-    "imageAlt": "Coleção de discos de vinil organizada em uma estante."
-  },
-  "UnderFrequencyPage": {
-    "metadataTitle": "UNDER FREQUENCY — Uma iniciativa em construção",
-    "metadataDescription": "UNDER FREQUENCY representa uma iniciativa independente em desenvolvimento, conectada à cultura underground em sentido amplo, abrangendo música, cenas alternativas, festas, movimentos independentes, tecnologia e conexões entre pessoas.",
-    "heroImageAlt": "Discos de vinil em uma coleção ligada à cultura da música eletrônica.",
-    "heroEyebrow": "MÚSICA / TECNOLOGIA / CONEXÃO",
-    "headline": "A FREQUÊNCIA CONTINUA.",
-    "subheading": "Iniciativa independente em desenvolvimento, dedicada à cultura underground e às conexões entre pessoas.",
-    "scrollLabel": "CONHEÇA A INICIATIVA",
-    "originIndex": "01 — ORIGEM",
-    "originEyebrow": "UMA IDEIA EM MOVIMENTO",
-    "originTitle": "Conexões que atravessam a pista.",
-    "originParagraphOne": "A UNDER FREQUENCY nasce da vontade de aproximar pessoas através de música, festas e conexões independentes. Explora cenas alternativas, tecnologia e encontros que fortalecem a cultura underground em seu sentido amplo. A pista e a tecnologia criam caminhos para que essas conexões continuem além de uma noite.",
-    "originParagraphTwo": "A iniciativa está em desenvolvimento e ainda toma forma. Sua construção parte da escuta, da pesquisa e do diálogo com pessoas que vivem e mantêm essa cultura em movimento.",
-    "originStatement": "Uma ideia independente, guiada pela música e construída em conexão.",
-    "visionIndex": "02 — VISÃO",
-    "visionEyebrow": "CULTURA / COMUNIDADE / POSSIBILIDADES",
-    "visionTitle": "O que pode surgir da conexão.",
-    "visionText": "Nossa visão é explorar como música, festas, tecnologia e conexões entre pessoas podem fortalecer a cultura underground em seu sentido amplo. Diferentes caminhos ainda estão sendo pesquisados e desenvolvidos, com respeito às comunidades e cenas alternativas que já existem.",
-    "connect": "APROXIMAR PESSOAS",
-    "document": "REGISTRAR HISTÓRIAS",
-    "strengthen": "FORTALECER A CULTURA",
-    "dimensionsIndex": "03 — POSSIBILIDADES",
-    "dimensionsEyebrow": "PESQUISA / DESENVOLVIMENTO",
-    "dimensionsTitle": "Frentes em exploração.",
-    "inDevelopment": "EM DESENVOLVIMENTO",
-    "digitalTitle": "Digital",
-    "digitalText": "Investigar ferramentas e experiências digitais que possam ampliar o acesso à música, à informação e às conexões da cultura underground.",
-    "physicalTitle": "Encontros",
-    "physicalText": "Explorar possibilidades de encontros e experiências presenciais ligadas à música e à cultura independente. Não há um espaço físico estabelecido; esta frente ainda está em concepção.",
-    "physicalImageAlt": "Pessoas reunidas em uma pista escura, em um encontro de música eletrônica.",
-    "closingIndex": "04 — EM CONSTRUÇÃO",
-    "closingTextOne": "A ideia está em movimento.",
-    "closingTextTwo": "A frequência se constrói em conjunto.",
-    "closingSignature": "UNDER FREQUENCY",
-    "closingCta": "ACOMPANHE A UNDER FREQUENCY",
-    "closingCtaNote": "Acompanhe o desenvolvimento desta iniciativa independente pelos canais da UNDER FREQUENCY."
-  },
   "Media": {
-    "index": "05 — MÍDIA",
+    "index": "03 — MÍDIA",
     "title": "MATERIAL DE IMPRENSA.",
     "intro": "Materiais oficiais do FR4GMNT para divulgação, eventos e imprensa. Acesse informações sobre o artista, fotografias promocionais, sets e dados técnicos.",
     "biographyTitle": "BIOGRAFIA",
@@ -123,15 +74,15 @@
     "presskitUnavailable": "DOCUMENTO EM PREPARAÇÃO"
   },
   "Contact": {
-  "index": "06 — CONTATO",
-  "eyebrow": "BOOKING / COLABORAÇÕES",
-  "title": "VAMOS CONVERSAR.",
-  "description": "Para convites, apresentações, colaborações e projetos ligados à música eletrônica underground, entre em contato.",
-  "bookingLabel": "CONTATO PARA BOOKING",
-  "emailNote": "Entre em contato diretamente por e-mail.",
-  "socialLabel": "ACOMPANHE O FR4GMNT",
-  "openExternal": "abre em nova aba"
-},
+    "index": "04 — CONTATO",
+    "eyebrow": "BOOKING / COLABORAÇÕES",
+    "title": "VAMOS CONVERSAR.",
+    "description": "Para convites, apresentações, colaborações e projetos ligados à música eletrônica underground, entre em contato.",
+    "bookingLabel": "CONTATO PARA BOOKING",
+    "emailNote": "Entre em contato diretamente por e-mail.",
+    "socialLabel": "ACOMPANHE O FR4GMNT",
+    "openExternal": "abre em nova aba"
+  },
   "Metadata": {
     "title": "FR4GMNT — Kit de imprensa",
     "description": "FR4GMNT — Música eletrônica underground do Rio de Janeiro. Techno, Dark Disco e EBM."
